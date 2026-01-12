@@ -1,0 +1,102 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Add Server" : {
+      "comment" : "This is the label of a button that is used to add a new server."
+    },
+    "Compression" : {
+      "comment" : "The label of a toggle; the toggle indicates whether compression is enabled during transmit."
+    },
+    "Connection" : {
+      "comment" : "The title of a configuration section."
+    },
+    "Connection Mode" : {
+      "comment" : "The label of a picker."
+    },
+    "Delete" : {
+      "comment" : "An option in the context menu. It deletes a server from saved list."
+    },
+    "Disable" : {
+      "comment" : "An option in the context menu. It prevents the server from being started automatically."
+    },
+    "Enable" : {
+      "comment" : "An option in the context menu. It allows the server to start automatically."
+    },
+    "Encryption" : {
+      "comment" : "The title of a configuration section."
+    },
+    "Error" : {
+      "comment" : "The status of the client process"
+    },
+    "Exit" : {
+      "comment" : "An option in the status bar menu. The program is terminated by this action."
+    },
+    "Fast" : {
+      "comment" : "An option in the connection mode. It’s faster than ‘Normal’."
+    },
+    "Fast 2" : {
+      "comment" : "An option in the connection mode. It’s faster than ‘Fast’."
+    },
+    "Fast 3" : {
+      "comment" : "An option in the connection mode. It’s the fastest."
+    },
+    "Initializing..." : {
+
+    },
+    "KctM Control" : {
+
+    },
+    "MTU" : {
+
+    },
+    "No Server Selected" : {
+
+    },
+    "Normal" : {
+
+    },
+    "Protocol Tuning" : {
+
+    },
+    "Remote Address (Host:Port)" : {
+
+    },
+    "Running (PID: %d)" : {
+
+    },
+    "Security" : {
+
+    },
+    "Select or add a server from the sidebar" : {
+
+    },
+    "Server Name" : {
+
+    },
+    "Servers" : {
+
+    },
+    "Settings" : {
+
+    },
+    "Start Server" : {
+
+    },
+    "Starting..." : {
+
+    },
+    "Status & Logs" : {
+
+    },
+    "Stop Server" : {
+
+    },
+    "Stopped" : {
+
+    },
+    "TCP Mode" : {
+
+    }
+  },
+  "version" : "1.1"
+}
