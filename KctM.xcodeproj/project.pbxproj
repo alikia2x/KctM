@@ -7,12 +7,49 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		C42E930A2F15025600F89B9F /* KctM.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KctM.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C42E930A2F15025600F89B9F /* KctM ARM64.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "KctM ARM64.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C4C6750C2F1E34B60063059C /* KctM AMD64.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "KctM AMD64.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C4C675222F1E3C4A0063059C /* KctM.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KctM.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		C4C675032F1E31970063059C /* Exceptions for "KctM" folder in "KctM ARM64" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"binary/kcptun-darwin-amd64",
+				"binary/kcptun-darwin-arm64",
+				"binary/kcptun-darwin-universal",
+			);
+			target = C42E93092F15025600F89B9F /* KctM ARM64 */;
+		};
+		C4C6750D2F1E34B60063059C /* Exceptions for "KctM" folder in "KctM AMD64" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"binary/kcptun-darwin-amd64",
+				"binary/kcptun-darwin-arm64",
+				"binary/kcptun-darwin-universal",
+			);
+			target = C4C675042F1E34B60063059C /* KctM AMD64 */;
+		};
+		C4C675232F1E3C4A0063059C /* Exceptions for "KctM" folder in "KctM" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"binary/kcptun-darwin-amd64",
+				"binary/kcptun-darwin-arm64",
+				"binary/kcptun-darwin-universal",
+			);
+			target = C4C6751A2F1E3C4A0063059C /* KctM */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		C42E930C2F15025600F89B9F /* KctM */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				C4C675232F1E3C4A0063059C /* Exceptions for "KctM" folder in "KctM" target */,
+				C4C675032F1E31970063059C /* Exceptions for "KctM" folder in "KctM ARM64" target */,
+				C4C6750D2F1E34B60063059C /* Exceptions for "KctM" folder in "KctM AMD64" target */,
+			);
 			path = KctM;
 			sourceTree = "<group>";
 		};
@@ -20,6 +57,20 @@
 
 /* Begin PBXFrameworksBuildPhase section */
 		C42E93072F15025600F89B9F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C4C675062F1E34B60063059C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C4C6751C2F1E3C4A0063059C /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -40,7 +91,9 @@
 		C42E930B2F15025600F89B9F /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				C42E930A2F15025600F89B9F /* KctM.app */,
+				C42E930A2F15025600F89B9F /* KctM ARM64.app */,
+				C4C6750C2F1E34B60063059C /* KctM AMD64.app */,
+				C4C675222F1E3C4A0063059C /* KctM.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,13 +101,60 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		C42E93092F15025600F89B9F /* KctM */ = {
+		C42E93092F15025600F89B9F /* KctM ARM64 */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = C42E93172F15025800F89B9F /* Build configuration list for PBXNativeTarget "KctM" */;
+			buildConfigurationList = C42E93172F15025800F89B9F /* Build configuration list for PBXNativeTarget "KctM ARM64" */;
 			buildPhases = (
 				C42E93062F15025600F89B9F /* Sources */,
 				C42E93072F15025600F89B9F /* Frameworks */,
 				C42E93082F15025600F89B9F /* Resources */,
+				C4C675022F1E31950063059C /* ShellScript */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				C42E930C2F15025600F89B9F /* KctM */,
+			);
+			name = "KctM ARM64";
+			packageProductDependencies = (
+			);
+			productName = KctM;
+			productReference = C42E930A2F15025600F89B9F /* KctM ARM64.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C4C675042F1E34B60063059C /* KctM AMD64 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C4C675092F1E34B60063059C /* Build configuration list for PBXNativeTarget "KctM AMD64" */;
+			buildPhases = (
+				C4C675052F1E34B60063059C /* Sources */,
+				C4C675062F1E34B60063059C /* Frameworks */,
+				C4C675072F1E34B60063059C /* Resources */,
+				C4C675082F1E34B60063059C /* ShellScript */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				C42E930C2F15025600F89B9F /* KctM */,
+			);
+			name = "KctM AMD64";
+			packageProductDependencies = (
+			);
+			productName = KctM;
+			productReference = C4C6750C2F1E34B60063059C /* KctM AMD64.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C4C6751A2F1E3C4A0063059C /* KctM */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C4C6751F2F1E3C4A0063059C /* Build configuration list for PBXNativeTarget "KctM" */;
+			buildPhases = (
+				C4C6751B2F1E3C4A0063059C /* Sources */,
+				C4C6751C2F1E3C4A0063059C /* Frameworks */,
+				C4C6751D2F1E3C4A0063059C /* Resources */,
+				C4C6751E2F1E3C4A0063059C /* ShellScript */,
 			);
 			buildRules = (
 			);
@@ -67,7 +167,7 @@
 			packageProductDependencies = (
 			);
 			productName = KctM;
-			productReference = C42E930A2F15025600F89B9F /* KctM.app */;
+			productReference = C4C675222F1E3C4A0063059C /* KctM.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -102,7 +202,9 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				C42E93092F15025600F89B9F /* KctM */,
+				C4C6751A2F1E3C4A0063059C /* KctM */,
+				C42E93092F15025600F89B9F /* KctM ARM64 */,
+				C4C675042F1E34B60063059C /* KctM AMD64 */,
 			);
 		};
 /* End PBXProject section */
@@ -115,10 +217,95 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		C4C675072F1E34B60063059C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C4C6751D2F1E3C4A0063059C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		C4C675022F1E31950063059C /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "cp \"${PROJECT_DIR}/KctM/binary/kcptun-darwin-arm64\" \"${BUILT_PRODUCTS_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/kcptun-client\"\nchmod +x \"${BUILT_PRODUCTS_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/kcptun-client\"\n";
+		};
+		C4C675082F1E34B60063059C /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "cp \"${PROJECT_DIR}/KctM/binary/kcptun-darwin-amd64\" \"${BUILT_PRODUCTS_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/kcptun-client\"\nchmod +x \"${BUILT_PRODUCTS_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/kcptun-client\"\n";
+		};
+		C4C6751E2F1E3C4A0063059C /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "cp \"${PROJECT_DIR}/KctM/binary/kcptun-darwin-universal\" \"${BUILT_PRODUCTS_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/kcptun-client\"\nchmod +x \"${BUILT_PRODUCTS_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/kcptun-client\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		C42E93062F15025600F89B9F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C4C675052F1E34B60063059C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C4C6751B2F1E3C4A0063059C /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -251,14 +438,22 @@
 		C42E93182F15025800F89B9F /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				ARCHS = arm64;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				BINARY_SOURCE_PATH = "";
+				"BINARY_SOURCE_PATH[arch=arm64]" = "binary/kcptun-darwin-arm64";
+				"BINARY_SOURCE_PATH[arch=x86_64]" = "binary/kcptun-darwin-amd64";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_APP_SANDBOX = NO;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				EXCLUDED_ARCHS = x86_64;
+				"EXCLUDED_SOURCE_FILE_NAMES[arch=*]" = "";
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = KctM;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
 				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
@@ -268,6 +463,7 @@
 				);
 				MACOSX_DEPLOYMENT_TARGET = 14.6;
 				MARKETING_VERSION = 1.0;
+				ONLY_ACTIVE_ARCH = YES;
 				PRODUCT_BUNDLE_IDENTIFIER = com.alikia2x.kctm;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
@@ -283,14 +479,21 @@
 		C42E93192F15025800F89B9F /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				ARCHS = arm64;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				BINARY_SOURCE_PATH = "";
+				"BINARY_SOURCE_PATH[arch=arm64]" = "binary/kcptun-darwin-arm64";
+				"BINARY_SOURCE_PATH[arch=x86_64]" = "binary/kcptun-darwin-amd64";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_APP_SANDBOX = NO;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				EXCLUDED_ARCHS = x86_64;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = KctM;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
 				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
@@ -300,6 +503,168 @@
 				);
 				MACOSX_DEPLOYMENT_TARGET = 14.6;
 				MARKETING_VERSION = 1.0;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.alikia2x.kctm;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		C4C6750A2F1E34B60063059C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = x86_64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				BINARY_SOURCE_PATH = "";
+				"BINARY_SOURCE_PATH[arch=arm64]" = "binary/kcptun-darwin-arm64";
+				"BINARY_SOURCE_PATH[arch=x86_64]" = "binary/kcptun-darwin-amd64";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				EXCLUDED_ARCHS = arm64;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = KctM;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				MARKETING_VERSION = 1.0;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.alikia2x.kctm;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		C4C6750B2F1E34B60063059C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = x86_64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				BINARY_SOURCE_PATH = "";
+				"BINARY_SOURCE_PATH[arch=arm64]" = "binary/kcptun-darwin-arm64";
+				"BINARY_SOURCE_PATH[arch=x86_64]" = "binary/kcptun-darwin-amd64";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				EXCLUDED_ARCHS = arm64;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = KctM;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				MARKETING_VERSION = 1.0;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.alikia2x.kctm;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		C4C675202F1E3C4A0063059C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				BINARY_SOURCE_PATH = "";
+				"BINARY_SOURCE_PATH[arch=arm64]" = "binary/kcptun-darwin-arm64";
+				"BINARY_SOURCE_PATH[arch=x86_64]" = "binary/kcptun-darwin-amd64";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				EXCLUDED_ARCHS = "";
+				"EXCLUDED_SOURCE_FILE_NAMES[arch=*]" = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = KctM;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				MARKETING_VERSION = 1.0;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.alikia2x.kctm;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		C4C675212F1E3C4A0063059C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				BINARY_SOURCE_PATH = "";
+				"BINARY_SOURCE_PATH[arch=arm64]" = "binary/kcptun-darwin-arm64";
+				"BINARY_SOURCE_PATH[arch=x86_64]" = "binary/kcptun-darwin-amd64";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				EXCLUDED_ARCHS = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = KctM;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				MARKETING_VERSION = 1.0;
+				ONLY_ACTIVE_ARCH = NO;
 				PRODUCT_BUNDLE_IDENTIFIER = com.alikia2x.kctm;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
@@ -324,11 +689,29 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		C42E93172F15025800F89B9F /* Build configuration list for PBXNativeTarget "KctM" */ = {
+		C42E93172F15025800F89B9F /* Build configuration list for PBXNativeTarget "KctM ARM64" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				C42E93182F15025800F89B9F /* Debug */,
 				C42E93192F15025800F89B9F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C4C675092F1E34B60063059C /* Build configuration list for PBXNativeTarget "KctM AMD64" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C4C6750A2F1E34B60063059C /* Debug */,
+				C4C6750B2F1E34B60063059C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C4C6751F2F1E3C4A0063059C /* Build configuration list for PBXNativeTarget "KctM" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C4C675202F1E3C4A0063059C /* Debug */,
+				C4C675212F1E3C4A0063059C /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
